@@ -1,0 +1,1 @@
+class Solution{public:long long countSubarrays(vector<int>&nums,int minK,int maxK){long long r=0,c=0;for(int x:nums){if(x>=minK&&x<=maxK){c++;r+=c;}else c=0;}return r;}};

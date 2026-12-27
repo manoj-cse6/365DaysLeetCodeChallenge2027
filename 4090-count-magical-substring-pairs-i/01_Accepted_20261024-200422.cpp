@@ -1,0 +1,1 @@
+class Solution{public:int countMagicalPairs(string s){int n=s.size();long long r=0;for(int j=0;j<n-1;j++){long long a[27]={0},b[27]={0};int m=0,d=0;for(int i=j;i>=0;i--){int x=s[i]-'a';if(!((m>>x)&1)){m|=1<<x;d++;}a[d]++;}m=0;d=0;for(int k=j+1;k<n;k++){int x=s[k]-'a';if(!((m>>x)&1)){m|=1<<x;d++;}b[d]++;}for(int t=1;t<=26;t++)r+=a[t]*b[t];}return (int)r;}};

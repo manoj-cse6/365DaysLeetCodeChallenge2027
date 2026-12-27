@@ -1,0 +1,1 @@
+class Solution{public:long long maximizeSum(vector<int>&nums,int k){long long s=0;vector<long long>g;for(int x:nums){s+=x;string t=to_string(x);sort(t.rbegin(),t.rend());g.push_back(stoll(t)-x);}sort(g.rbegin(),g.rend());for(int i=0;i<k&&i<(int)g.size();i++)s+=g[i];return s;}};

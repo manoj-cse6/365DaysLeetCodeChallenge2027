@@ -1,0 +1,1 @@
+class Solution{public:vector<int>lastVisitedCell(vector<vector<char>>&grid){int m=grid.size(),n=grid[0].size(),r=0,c=0;vector<vector<int>>v(m,vector<int>(n));v[0][0]=1;while(1){char x=grid[r][c];int a=r+(x=='D')-(x=='U'),b=c+(x=='R')-(x=='L');if(a<0||b<0||a>=m||b>=n||v[a][b])return{r,c};v[a][b]=1;r=a;c=b;}}};

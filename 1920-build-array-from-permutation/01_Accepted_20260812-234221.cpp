@@ -1,0 +1,14 @@
+class Solution {
+public:
+    vector<int> buildArray(vector<int>& nums) {       
+        int j,k;
+        k=nums.size();
+        vector<int> ans;
+        for(int i=0;i<nums.size();i++){
+            j=nums[i];
+            ans.push_back(nums[j]);
+        }
+        return ans;
+    }
+};
+
