@@ -5,7 +5,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Challenge-365%20Days-blueviolet?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+  <a href="https://leetcode.com/u/ManojKumar997/" target="_blank">
+    <img src="https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
 </p>
 
 ---
